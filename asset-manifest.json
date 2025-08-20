@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/codingninjas-clone/static/css/main.54cc272a.css",
+    "main.js": "/codingninjas-clone/static/js/main.5a15237b.js",
+    "static/js/453.7a57ddb9.chunk.js": "/codingninjas-clone/static/js/453.7a57ddb9.chunk.js",
+    "index.html": "/codingninjas-clone/index.html",
+    "main.54cc272a.css.map": "/codingninjas-clone/static/css/main.54cc272a.css.map",
+    "main.5a15237b.js.map": "/codingninjas-clone/static/js/main.5a15237b.js.map",
+    "453.7a57ddb9.chunk.js.map": "/codingninjas-clone/static/js/453.7a57ddb9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.54cc272a.css",
+    "static/js/main.5a15237b.js"
+  ]
+}
