@@ -1,70 +1,117 @@
-# Getting Started with Create React App
+# 🧑‍💻 Coding Ninjas Clone  
+### Internship Project – Frontend Development
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  <img src="https://img.shields.io/badge/Internship-Frontend%20Development-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Deployment-GitHub%20Pages-orange?style=for-the-badge"/>
+</p>
 
-## Available Scripts
+<p align="center">
+  <a href="https://taherfakri.github.io/codingninjas-clone/"><strong>🚀 Live Demo</strong></a> |
+  <a href="https://github.com/TaherFakri/codingninjas-clone"><strong>📂 GitHub Repository</strong></a>
+</p>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📌 Internship Overview
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project was developed as part of my **Frontend Development Internship**.  
+The goal was to **replicate a real-world EdTech product UI** while following **industry-standard frontend practices**.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The project is a **frontend clone of the Coding Ninjas website**, focusing on:
+- Layout accuracy  
+- Responsiveness  
+- Clean UI structure  
+- Maintainable code  
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🎯 Internship Objectives
 
-### `npm run build`
+- Understand **real-world UI architecture**
+- Apply **HTML semantics & CSS best practices**
+- Build **responsive layouts**
+- Gain experience with **frontend deployment**
+- Improve **JavaScript-based UI interactivity**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🧱 Application Structure (High-Level)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```mermaid
+graph TD
+    UI[User Interface]
+    HTML[HTML Structure]
+    CSS[CSS Styling]
+    JS[JavaScript Logic]
+    DEPLOY[GitHub Pages]
 
-### `npm run eject`
+    UI --> HTML
+    UI --> CSS
+    UI --> JS
+    HTML --> DEPLOY
+    CSS --> DEPLOY
+    JS --> DEPLOY
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+## 🔄 User Interaction Flow
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant UI as Website UI
+    participant JS as JavaScript
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+    U->>UI: Load Website
+    UI->>JS: Initialize Scripts
+    U->>UI: Click Navigation / Buttons
+    JS->>UI: Update UI State
 
-## Learn More
+```
+## ✨ Internship Highlights
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+* 🎓 **Professional Development:** Built as a core project during my tenure at **Codex Intern**.
+* 🎯 **Pixel Perfection:** Focused on accurate UI replication of the original platform.
+* 📱 **Fully Responsive:** Optimized for Desktop, Tablet, and Mobile viewing.
+* 🧹 **Clean Code:** Adhered to modular coding practices for maintainability.
+* 🚀 **Fast Deployment:** Hosted and live via **GitHub Pages**.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🌟 Features Implemented
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* **Responsive Navigation:** Sticky navbar with a mobile-friendly toggle menu.
+* **Hero Section:** Dynamic layout with clear Call-to-Action (CTA) elements.
+* **Modern Layouts:** Advanced use of **CSS Flexbox** and **Grid** for content organization.
+* **Interactive UI:** Hover effects, smooth transitions, and DOM-based interactions.
+* **Visual Hierarchy:** Careful attention to typography, spacing, and brand colors.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🛠 Tech Stack
 
-### Making a Progressive Web App
+### Frontend
+* **HTML5:** Semantic markup for SEO and accessibility.
+* **CSS3:** Flexbox, Grid, Media Queries, and Custom Properties.
+* **JavaScript (Vanilla):** Direct DOM manipulation for UI interactivity.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Tools & Platforms
+* **Git & GitHub:** Version control and collaboration.
+* **GitHub Pages:** Seamless frontend deployment.
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📂 Project Structure
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```text
+codingninjas-clone/
+├── assets/            # Images, brand icons, and fonts
+├── css/
+│   └── style.css      # Core styles and responsive breakpoints
+├── js/
+│   └── script.js      # Navbar toggles and UI logic
+├── index.html         # Main entry point
+└── README.md          # Project documentation
+```
